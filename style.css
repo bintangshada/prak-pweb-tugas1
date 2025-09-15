@@ -1,0 +1,39 @@
+body{
+    background-color: green;
+}
+.header{
+    padding: 24px;
+    background-color: lightblue;
+    color: yellow;
+}
+
+.navbar{
+    display: block;
+    margin: -4px 0px;
+    background-color: cornflowerblue;
+    color: white;
+    padding: 10px;
+}
+
+.nav-link{
+    color:white;
+}
+
+.content{
+    background-color: grey;
+    padding: 24px;
+}
+
+.footer{
+    background-color: cornflowerblue;
+    padding: 15px;
+    color: white;
+    max-height: fit-content;
+    margin-top: auto;
+    margin-bottom: auto;
+}
+
+.footer p {
+    margin: 0;
+    padding: 0;
+}
