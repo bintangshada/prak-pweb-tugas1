@@ -3,52 +3,79 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tugas Praktikum Web 2</title>
-        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
-        <link rel="stylesheet" href="style.css">
+    <title>Pecinta Hewan Peliharaan</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Montserrat:700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Open+Sans&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <div class="container">
         <div class="header">
-            <h1>Buat Website</h1>
+            <h1>Petlovers</h1>
         </div>
         <div class="navbar">
             <nav class="navbar navbar-expand-lg">
                 <ul class="navbar-nav">
-                <li class="nav-item">
-                    <a class="nav-link" href="./index.html">Home</a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link" href="./form.html">Form</a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link" href="./aksi.html">Aksi</a>
-                </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="form.html">Form</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="aksi.html">Aksi</a>
+                    </li>
                 </ul>
             </nav>
         </div>
         <div class="content">
-            <div>
-                <h1>Judul Artikel</h1>
-            </div>
-            <div class="row">
-                <div class="col-3">
-                    <img src="./yousef-espanioly-hL4JNNkWiwI-unsplash.jpg" alt="Gambar" width="300px" height="200px">
+            <section class="text-center">
+                <img src="./james-barker-v3-zcCWMjgM-unsplash.jpg" class="rounded">
+                <h1>Selamat Datang di Komunitas Pecinta Hewan!</h1>
+                <p>Ciptakan rumah baru untuk hewan peliharaan yang membutuhkan</p>
+                <div class="adoption-counter">
+                    <span id="counter">0</span>
+                    <span> hewan telah diadopsi!</span>
                 </div>
-                <div class="col-9">
-                    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ducimus quod itaque labore deleniti, explicabo perferendis molestias temporibus, voluptates eos tenetur expedita iusto odio dignissimos tempore veniam, rerum cum ipsa autem.</p>
-                    <p>
-                        Lorem, ipsum dolor sit amet consectetur adipisicing elit. Voluptas eius culpa consequuntur distinctio ipsum cum, nemo consectetur optio nisi dolores vitae quidem fuga perferendis enim magnam animi voluptatum, voluptatibus ipsam?
-                    </p>
+            </section>
+            <section class="mt-4">
+                <h2>Kenapa Adopsi Hewan?</h2>
+                <p>Mengadopsi hewan peliharaan adalah langkah yang membantu mereka mendapatkan rumah dan juga membantu mengurangi populasi hewan terlantar.</p>
+            </section>
+            <section class="mt-4">
+                <h2>Gallery</h2>
+                <div class="row">
+                    <div class="col-6 mb-3">
+                        <img src="./james-barker-v3-zcCWMjgM-unsplash.jpg" class="gallery-img img-fluid rounded" alt="Dog">
+                    </div>
+                    <div class="col-6 mb-3">
+                        <img src="./james-barker-v3-zcCWMjgM-unsplash.jpg" class="gallery-img img-fluid rounded" alt="Cat">
+                    </div>
                 </div>
-            </div>
+            </section>
         </div>
         <div class="footer">
             <p>Copyright &copy; 2025</p>
         </div>
     </div>
-    
-    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js" integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y" crossorigin="anonymous"></script>
+    <script>
+        let count = 0;
+        const counter = document.getElementById('counter');
+        function animateCounter(target) {
+            let current = 0;
+            const interval = setInterval(() => {
+                if (current < target) {
+                    current++;
+                    counter.textContent = current;
+                } else {
+                    clearInterval(interval);
+                }
+            }, 50);
+        }
+        animateCounter(128);
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js" crossorigin="anonymous"></script>
 </body>
 </html>

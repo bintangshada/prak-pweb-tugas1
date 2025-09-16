@@ -1,16 +1,16 @@
 body{
-    background-color: green;
+    background-color: #C78B38;
 }
 .header{
     padding: 24px;
-    background-color: lightblue;
-    color: yellow;
+    background-color: #ffb347;
+    color: white;
 }
 
 .navbar{
     display: block;
     margin: -4px 0px;
-    background-color: cornflowerblue;
+    background-color: #ffb347;
     color: white;
     padding: 10px;
 }
@@ -20,7 +20,7 @@ body{
 }
 
 .content{
-    background-color: grey;
+    background-color: #c1e1c1;
     padding: 24px;
 }
 
@@ -36,4 +36,19 @@ body{
 .footer p {
     margin: 0;
     padding: 0;
+}
+
+.adoption-counter{
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+.btn-submit{
+    background-color: #ffb347;
+    color: white;
+}
+
+.btn-submit:hover{
+    background-color: #C78B38;
+    color: white;
 }
